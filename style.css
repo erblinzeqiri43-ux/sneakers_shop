@@ -1,0 +1,29 @@
+body{
+background: linear-gradient(to right, red 0%, blue 100%);
+}
+
+.box{
+width: 80%;
+margin: auto;
+background-color: whitesmoke;
+padding: 20px;
+box-shadow: 0 0 10% black;
+border: 22px solid white;
+border-radius: 32px;
+}
+
+
+a {
+    text-decoration: none;
+}
+
+
+.merriweather-uniquifier {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
